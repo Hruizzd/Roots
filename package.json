@@ -1,0 +1,12 @@
+{
+  "name": "roots",
+  "version": "1.0.0",
+  "description": "ROOTS - Juego de terror psicologico",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "build": "echo 'Static HTML site - no build needed'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
